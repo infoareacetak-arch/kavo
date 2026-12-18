@@ -29,7 +29,7 @@ function ChatWorkspace() {
       <div className="flex-1 space-y-4 overflow-y-auto">
         {messages.length === 0 && (
           <div className="flex h-full items-center justify-center">
-            <h2 className="text-3xl font-bold text-[#9BEA83]">
+            <h2 className="font-heading text-3xl font-bold text-[#9BEA83]">
               Ceritakan masalah lu, kita jadikan solusi.
             </h2>
           </div>
