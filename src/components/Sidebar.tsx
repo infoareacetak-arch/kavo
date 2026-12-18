@@ -1,3 +1,5 @@
+import logo from "../assets/logo_teks_Kavo.svg"
+
 const menus = ["Workspace", "Proyek Saya", "Template", "Pengaturan"]
 
 type Props = {
@@ -8,7 +10,7 @@ type Props = {
 function Sidebar({ active, onSelect }: Props) {
   return (
     <aside className="flex w-64 flex-col bg-[#031D1D] p-5 text-white">
-      <h1 className="font-heading mb-8 text-2xl font-bold text-[#9BEA83]">KAVO</h1>
+      <img src={logo} alt="KAVO" className="mb-8 h-6 w-auto self-start" />
 
       <nav className="flex flex-col gap-2">
         {menus.map((menu) => (
